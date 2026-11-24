@@ -1,6 +1,6 @@
 {
   "name": "chainlist-rpcs",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "type": "module",
   "description": "Wrapper around the rpcs as published by DefiLlama/chainlist.",
   "main": "app.js",
